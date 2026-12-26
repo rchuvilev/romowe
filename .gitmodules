@@ -1,0 +1,6 @@
+[submodule "ragana"]
+	path = ragana
+	url = https://github.com/rchuvilev/ragana.git
+[submodule "laima"]
+	path = laima
+	url = https://github.com/rchuvilev/laima.git
