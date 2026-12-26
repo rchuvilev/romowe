@@ -7,3 +7,6 @@
 [submodule "daines"]
 	path = daines
 	url = https://github.com/rchuvilev/daines.git
+[submodule "vaidelots"]
+	path = vaidelots
+	url = https://github.com/rchuvilev/vaidelots.git
