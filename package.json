@@ -1,0 +1,43 @@
+{
+  "name": "romowe",
+  "version": "0.1.0",
+  "description": "Clean Node.js boilerplate with npx-publishable CLI",
+  "type": "module",
+  "bin": {
+    "romowe": "bin/romowe.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "start": "node bin/romowe.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "boilerplate",
+    "cli",
+    "npx",
+    "nodejs"
+  ],
+  "author": "Roman Chuvilev <rchuvilev@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rchuvilev/romowe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rchuvilev/romowe/issues"
+  },
+  "homepage": "https://github.com/rchuvilev/romowe#readme"
+}
