@@ -65,12 +65,13 @@ explicit `--prefix`.
 
 ## Submodules
 
-This repo vendors two sibling projects as git submodules:
+This repo vendors three sibling projects as git submodules:
 
 | path | repo |
 |---|---|
 | `ragana/` | https://github.com/rchuvilev/ragana |
 | `laima/` | https://github.com/rchuvilev/laima |
+| `daines/` | https://github.com/rchuvilev/daines |
 
 ```sh
 git clone --recurse-submodules https://github.com/rchuvilev/romowe.git
